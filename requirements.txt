@@ -1,0 +1,7 @@
+customtkinter
+matplotlib
+pillow
+pyinstaller
+pandas
+aiosqlite
+
